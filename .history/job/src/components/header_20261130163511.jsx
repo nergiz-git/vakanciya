@@ -1,0 +1,30 @@
+
+export default function Header(){
+    return(
+  <header className="header">
+    <div className="logo"></div>
+    <nav>
+        <Link href="/vacancies">Vakansiyalar</Link>
+        <Link href="/companies">Şirkətlər</Link>
+        <Link href="/courses">Kurslar</Link>
+        <Link href="/services">Xidmətlər</Link>
+        <Link href="/about">Haqqımızda</Link>
+    </nav>
+
+    <div className="header-a">
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+  </header>
+    )
+}

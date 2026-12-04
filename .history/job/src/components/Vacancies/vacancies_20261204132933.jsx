@@ -1,0 +1,28 @@
+
+import "./Vacancies.css";
+
+
+export default function Vacancies() {
+    return (
+        <div className="vacancies-page">
+            <section className="vacancy-search">
+              <div className="container">
+                <h1>12 480 aktiv vakansiya</h1>
+                <div className="search-bar">
+                    <div class></div>
+                </div>
+              </div>
+            </section>
+
+
+
+
+
+
+            <section className="vacancies-content">
+                <aside className="vacancy-filters"></aside>
+                <div className="vacancy-results"></div>
+            </section>
+        </div>
+    );
+}

@@ -1,0 +1,170 @@
+
+import "./home.css";
+import {
+    Search,
+    BriefcaseBusiness,
+    MapPin,
+    Sparkles,
+    GraduationCap,
+    Check,
+    ShoppingCart,
+    Truck,
+    Utensils,
+    Landmark,
+    Laptop,
+    Hammer,
+} from "lucide-react";
+
+export default function Home() {
+    return (
+        <>
+            <section className="hero">
+                <div className="container">
+                    <div className="hero-content">
+                        <div className="hero-left">
+                            <div className="hero-badge">
+                                <Sparkles size={15} />
+                                Azərbaycanın #1 təlim və iş platforması
+                            </div>
+
+                            <h1>
+                                İş tap.
+                                <br />
+                                Peşə öyrən.
+                                <br />
+                                Xidmət göstər.
+                            </h1>
+
+                            <p className="hero-description">
+                                Minlərlə vakansiya, peşəkar kurslar və
+                                yaxınlığınızdakı ustalar — hamısı bir tətbiqdə.
+                            </p>
+
+                            <div className="search-box">
+                                <div className="search-field">
+                                    <span>Vəzifə</span>
+                                    <strong>
+                                        <BriefcaseBusiness size={17} />
+                                        Satış məsləhətçisi
+                                    </strong>
+                                </div>
+
+                                <div className="search-field">
+                                    <span>Şəhər / rayon</span>
+                                    <strong>
+                                        <MapPin size={17} />
+                                        Bakı
+                                    </strong>
+                                </div>
+
+                                <button className="search-button">
+                                    <Search size={17} />
+                                    Axtar
+                                </button>
+                            </div>
+
+                            <div className="popular">
+                                <span>Populyar:</span>
+                                {["Kuryer", "Kassir", "Satıcı", "Mühasib", "Operator"].map(
+                                    (item) => (
+                                        <button key={item}>{item}</button>
+                                    )
+                                )}
+                            </div>
+                        </div>
+
+                        <div className="hero-right">
+                            <img src="/glow.png" className="phone-bg-image" alt="Logo" />
+                            <div className="phone">
+                                <h3>Salam, Aygün</h3>
+
+                                <div className="phone-search">
+                                    <Search size={14} />
+                                    Vakansiya axtar
+                                </div>
+
+                                {[
+                                    ["G", "Satış məsləhətçisi", "Grandmart · 900 – 1200 ₼"],
+                                    ["B", "Kuryer", "Bolt · 1100 – 1600 ₼"],
+                                    ["A", "Operator", "Azercell · 1000 – 1300 ₼"],
+                                    ["K", "Kassir", "Bravo · 800 – 950 ₼"],
+                                ].map((job) => (
+                                    <div className="phone-job" key={job[1]}>
+                                        <div className="job-letter">{job[0]}</div>
+                                        <div>
+                                            <strong>{job[1]}</strong>
+                                            <small>{job[2]}</small>
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+
+                            <div className="course-notification">
+                                <GraduationCap size={21} />
+                                <div>
+                                    <strong>Barista kursu</strong>
+                                    <small>Sentyabr 12 başlaya bilər</small>
+                                </div>
+                            </div>
+
+                            <div className="success-notification">
+                                <Check size={19} />
+                                <div>
+                                    <strong>Müraciət göndərildi</strong>
+                                    <small>Grandmart · indi</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </section>
+
+            <section className="statistics">
+                <div className="container statistics-content">
+                    <div>
+                        <h2>12 480</h2>
+                        <p>aktiv vakansiya</p>
+                    </div>
+
+                    <div>
+                        <h2>3 200+</h2>
+                        <p>əməkdaş şirkət</p>
+                    </div>
+
+                    <div>
+                        <h2>48 000</h2>
+                        <p>kursant</p>
+                    </div>
+
+                    <div>
+                        <h2>6 750</h2>
+                        <p>təsdiqlənmiş usta</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <section className="categories">
+                <div className="container">
+               <div className="categories-header">
+                <div>
+                    <h2>Kateqoriya üzrə axtar</h2>
+                    <p>Sənayedən xidmətə — 24 sahədə vakansiya</p>
+                </div>
+
+                <a href="#">Hamısına bax →</a>
+               </div>
+
+               <div className="categories-grid">
+                {
+                    
+                }
+               </div>
+                 
+                </div>
+            </section>
+        </>
+    );
+}
