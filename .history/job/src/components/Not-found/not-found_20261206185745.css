@@ -1,0 +1,132 @@
+
+.not-found-page {
+  min-height: 75vh;
+  background: #f5f6fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.not-found-content {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.not-found-number {
+  font-size: clamp(110px, 16vw, 190px);
+  font-weight: 800;
+  line-height: 1;
+  color: #e81750;
+  margin: 0;
+}
+
+.not-found-content h2 {
+  font-size: 34px;
+  font-weight: 800;
+  color: #171923;
+  margin: 20px 0;
+}
+
+.not-found-content p {
+  max-width: 570px;
+  margin: 15px auto 25px;
+  color: #777b87;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.not-found-search {
+  display: flex;
+  max-width: 570px;
+  margin: 25px auto;
+  padding: 7px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.not-found-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-family: inherit;
+}
+
+.not-found-search button {
+  background: #e81750;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.not-found-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.not-found-primary,
+.not-found-secondary {
+  padding: 14px 24px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.not-found-primary {
+  background: #e81750;
+  color: white;
+}
+
+.not-found-secondary {
+  background: white;
+  color: #171923;
+  border: 1px solid #ddd;
+}
+
+.not-found-popular {
+  margin-top: 45px;
+}
+
+.not-found-popular h3 {
+  color: #858995;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.not-found-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.not-found-grid a {
+  background: white;
+  padding: 30px 15px;
+  border-radius: 18px;
+  border: 1px solid #eee;
+  color: #171923;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media (max-width: 650px) {
+  .not-found-content h2 {
+    font-size: 25px;
+  }
+
+  .not-found-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

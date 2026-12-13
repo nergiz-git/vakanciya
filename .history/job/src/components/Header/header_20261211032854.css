@@ -1,0 +1,186 @@
+/* .header {
+    width: 100%;
+    height: 76px;
+    background-color: #ffffff;
+
+}
+
+.header-content {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: #14161F;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+
+
+.header-actions a {
+    text-decoration: none;
+    color: #171717;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+
+.header-actions .register {
+    background-color: #f1f1f3;
+    padding: 12px 20px;
+    border-radius: 25px;
+}
+
+.header-actions button {
+    background-color: #E8174F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.logo {
+    cursor: pointer;
+    text-decoration: none;
+} */
+
+
+
+
+/* header.css-in sonuna əlavə et */
+
+.user-menu {
+    position: relative;
+}
+
+.user-menu-trigger {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 6px 4px 4px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    cursor: pointer;
+    color: #1a1a1a;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.user-menu-trigger:hover,
+.user-menu-trigger[aria-expanded="true"] {
+    background: #f4f4f5;
+    border-color: #e4e4e7;
+}
+
+.user-menu-trigger:focus-visible {
+    outline: 2px solid #e91e63; /* brend rəngini bura yaz */
+    outline-offset: 2px;
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e91e63; /* brend rəngini bura yaz */
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.user-menu-chevron {
+    transition: transform 0.15s ease;
+}
+
+.user-menu-chevron.open {
+    transform: rotate(180deg);
+}
+
+.user-menu-dropdown {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    min-width: 170px;
+    padding: 6px;
+    background: #fff;
+    border: 1px solid #e4e4e7;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.user-menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 14px;
+    color: #1a1a1a;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.user-menu-item:hover,
+.user-menu-item:focus-visible {
+    background: #f4f4f5;
+    outline: none;
+}
+
+.user-menu-logout {
+    color: #d32f2f;
+}
+
+.user-menu-logout:hover,
+.user-menu-logout:focus-visible {
+    background: #fdecec;
+}
+
+/*
+  Qeyd: əvvəlki kodda Çıxış düyməsi "register-btn" klasını istifadə edirdi,
+  ona görə də artıq qırmızı doldurulmuş düymə kimi görünmür.
+  Yalnız "Tətbiqi yüklə" əsas çağırış düyməsi kimi qalır.
+*/

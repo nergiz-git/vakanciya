@@ -1,0 +1,1 @@
+c:\Users\user\Downloads\ChatGPT Image Dec 8, 2026, 07_36_45 PM.png
